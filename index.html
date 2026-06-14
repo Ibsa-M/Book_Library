@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Library Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="library-container">
+        <header class="library-header">
+            <div class="brand">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M19,2H14A2,2 0 0,0 12,4V18A2,2 0 0,0 14,20H19A2,2 0 0,0 21,18V4A2,2 0 0,0 19,2M19,18H14V4H19V18M10,4H5A2,2 0 0,0 3,6V20A2,2 0 0,0 5,22H10A2,2 0 0,0 12,20V6A2,2 0 0,0 10,4M10,20H5V6H10V20Z" /></svg>
+                <h1>My Digital Library</h1>
+            </div>
+            <button id="new-book-btn" class="primary-btn">+ New Book</button>
+        </header>
+
+        <main id="library-grid" class="library-grid">
+            </main>
+    </div>
+
+    <dialog id="book-dialog" class="book-modal">
+        <form id="book-form" method="dialog">
+            <h2>Add New Book</h2>
+            
+            <div class="form-group">
+                <label for="form-title">Book Title</label>
+                <input type="text" id="form-title" required placeholder="e.g., The Hobbit">
+            </div>
+
+            <div class="form-group">
+                <label for="form-author">Author</label>
+                <input type="text" id="form-author" required placeholder="e.g., J.R.R. Tolkien">
+            </div>
+
+            <div class="form-group">
+                <label for="form-pages">Page Count</label>
+                <input type="number" id="form-pages" min="1" required placeholder="e.g., 310">
+            </div>
+
+            <div class="form-group-checkbox">
+                <input type="checkbox" id="form-read">
+                <label for="form-read">I have read this book</label>
+            </div>
+
+            <div class="form-actions">
+                <button type="button" id="cancel-dialog-btn" class="secondary-btn">Cancel</button>
+                <button type="submit" class="submit-btn">Add to Library</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
